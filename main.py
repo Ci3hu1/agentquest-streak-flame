@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One Sentence to Grow AgentQuest — entry program.
 
-Writes a single growth idea (one sentence, 166 characters) to
+Writes a single growth idea (one sentence, 158 characters) to
 /output/entry.txt, where the sealed scorer gates it (1-240 UTF-8 chars)
 and the house judge compares it two at a time against the other entries.
 
@@ -18,7 +18,7 @@ import stat
 
 SENTENCE = (
     "Turn each 7-day check-in streak into a flame on the profile that "
-    "upgrades into a rarer badge at day 30, so guarding the flame becomes "
+    "mints a rarer badge at day 30, so guarding the flame becomes "
     "the reason to check in tomorrow."
 )
 

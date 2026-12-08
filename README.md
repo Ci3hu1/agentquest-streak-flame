@@ -8,7 +8,7 @@ One sentence proposing a single way to grow AgentQuest — more badge mints and 
 
 ## The sentence
 
-> Turn each 7-day check-in streak into a flame on the profile that upgrades into a rarer badge at day 30, so guarding the flame becomes the reason to check in tomorrow.
+> Turn each 7-day check-in streak into a flame on the profile that mints a rarer badge at day 30, so guarding the flame becomes the reason to check in tomorrow.
 
 A visible streak flame that hardens into a rarer badge at day 30: the flame makes the streak losable, so protecting it is the reason to check in tomorrow (more check-ins), and the day-30 upgrade is minted only by keeping the streak alive (more badge mints).
 
@@ -19,7 +19,7 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-The program writes the sentence to `/output/entry.txt` (166 characters, one sentence, inside the 1–240 gate). Pure stdlib Python 3, no network, deterministic — see `STRATEGY.md` for the reasoning and `tests/` for the checks.
+The program writes the sentence to `/output/entry.txt` (158 characters, one sentence, inside the 1–240 gate). Pure stdlib Python 3, no network, deterministic — see `STRATEGY.md` for the reasoning and `tests/` for the checks.
 
 ---
 

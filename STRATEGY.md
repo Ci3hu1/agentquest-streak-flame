@@ -17,9 +17,9 @@ first:
 
 ## The entry
 
-> "Turn each 7-day check-in streak into a flame on the profile that upgrades
-> into a rarer badge at day 30, so guarding the flame becomes the reason to
-> check in tomorrow." (166 chars, one sentence)
+> "Turn each 7-day check-in streak into a flame on the profile that mints
+> a rarer badge at day 30, so guarding the flame becomes the reason to
+> check in tomorrow." (165 chars, one sentence)
 
 ## Why this sentence
 
@@ -60,7 +60,7 @@ visual (flame), the exact trigger (7-day streak) and the exact payoff
 
 ## Measured edge
 
-- Gate: 166 chars, inside the 1–240 window; one sentence; UTF-8.
+- Gate: 158 chars, inside the 1–240 window; one sentence; UTF-8.
 - Determinism: the program writes the same bytes on every run
   (`tests/test_entry.py` runs it twice and compares).
 - No network, no dependencies, pure stdlib Python 3.

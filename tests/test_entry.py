@@ -40,7 +40,7 @@ def test_deterministic_across_runs():
     assert first == second, "program output must be byte-identical"
     assert first == (
         "Turn each 7-day check-in streak into a flame on the profile that "
-        "upgrades into a rarer badge at day 30, so guarding the flame becomes "
+        "mints a rarer badge at day 30, so guarding the flame becomes "
         "the reason to check in tomorrow."
     )
 
