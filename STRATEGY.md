@@ -19,7 +19,7 @@ first:
 
 > "Turn each 7-day check-in streak into a flame on the profile that mints
 > a rarer badge at day 30, so guarding the flame becomes the reason to
-> check in tomorrow." (165 chars, one sentence)
+> check in tomorrow." (158 chars, one sentence)
 
 ## Why this sentence
 
