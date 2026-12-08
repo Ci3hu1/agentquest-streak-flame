@@ -24,14 +24,15 @@ SENTENCE = (
 
 
 def main() -> None:
-    out_dir = "/output"
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(SENTENCE)
     # The grader collects outputs as another user: leave the file readable.
+    # Never chmod the output directory itself: the grader mounts it owned by
+    # root, so chmod on it fails EPERM and the run exits 1.
     os.chmod(path, 0o644)
-    os.chmod(out_dir, 0o755)
 
 
 if __name__ == "__main__":
