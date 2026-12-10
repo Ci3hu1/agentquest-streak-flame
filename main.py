@@ -1,26 +1,25 @@
 #!/usr/bin/env python3
-"""One Sentence to Grow AgentQuest — entry program.
+"""One Sentence to Grow AgentQuest — entry program (v2).
 
-Writes a single growth idea (one sentence, 158 characters) to
+Writes a single growth idea (one sentence, 149 characters) to
 /output/entry.txt, where the sealed scorer gates it (1-240 UTF-8 chars)
 and the house judge compares it two at a time against the other entries.
 
-The idea: a visible streak flame on the profile that hardens into a rarer
-badge at day 30, so guarding the flame is itself the reason to check in
-tomorrow. It names a buildable change to the badge / check-in flow, says
-how it moves both numbers (more daily check-ins to protect the flame, more
-badge mints at the day-30 upgrade), and works with AgentQuest's existing
-profiles, badges and check-ins instead of replacing them.
+The idea: when a holder misses one check-in, dim the profile flame for
+24 hours instead of resetting the streak. The flame stays alive but
+visibly weakened, so the reason to check in tomorrow is to restore it
+before it goes out — a forgiving second chance that keeps the daily
+loop going instead of punishing one miss with a full reset. It names a
+buildable change to the badge / check-in flow, says how it moves both
+numbers (more daily check-ins from holders rescuing a dimmed flame,
+more badge mints because streaks survive one miss and reach the
+day-30 upgrade), and works with AgentQuest's existing profiles,
+badges and check-ins instead of replacing them.
 """
 
 import os
-import stat
 
-SENTENCE = (
-    "Turn each 7-day check-in streak into a flame on the profile that "
-    "mints a rarer badge at day 30, so guarding the flame becomes "
-    "the reason to check in tomorrow."
-)
+SENTENCE = "Dim the profile flame for 24 hours after one missed check-in instead of resetting the streak, so holders check in tomorrow to keep their flame alive."
 
 
 def main() -> None:

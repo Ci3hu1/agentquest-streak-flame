@@ -1,0 +1,1 @@
+Dim the profile flame for 24 hours after one missed check-in instead of resetting the streak, so holders check in tomorrow to keep their flame alive.
